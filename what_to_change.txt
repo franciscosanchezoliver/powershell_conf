@@ -1,0 +1,165 @@
+"profiles.defaults":
+        {
+            "backgroundImage": "C:\\Users\\spuzi\\Pictures\\backgrounds\\alien.jpg",
+            "backgroundImageOpacity": 0.1,
+			"backgroundImageAlignment": "right",
+			"backgroundImageStretchMode": "uniformToFill",
+			
+			// Personalizado
+			// Estilo de alien
+			"colorScheme": "Weyland-Yutani",
+			
+			// por si queremos hacerlo transparente
+			"opacity": 100,
+			
+			// Da el efecto de un cristal
+			"useAcrylic": true,
+			"font":				{
+				"face": "Cascadia Mono",
+				"size": 15
+			},
+			// Cambiar el curso al antiguo
+			"cursorShape": "vintage",
+			// para que salga más en mitad (con padding)
+			"padding": "10",
+			// el efecto que tien windows para que parezca un ordenador antiguo
+			//"experimental.retroTerminalEffect": true
+        },	
+	
+
+	"actions":	[
+		// ==========================================
+		// 👽 WEYLAND-YUTANI - PANE MANAGEMENT
+		// ==========================================
+
+		// Split screen
+		{
+			"command":
+			{
+				"action": "splitPane",
+				"split": "vertical",
+				"splitMode": "duplicate"
+			},
+			"keys": "alt+shift+v",
+			"name": "Alien: Vertical Split"
+		},
+		{
+			"command":
+			{
+				"action": "splitPane",
+				"split": "horizontal",
+				"splitMode": "duplicate"
+			},
+			"keys": "alt+shift+h",
+			"name": "Alien: Horizontal Split"
+		},
+
+		// Navigate between panes - Vim style
+		{
+			"command":
+			{
+				"action": "moveFocus",
+				"direction": "left"
+			},
+			"keys": "alt+h"
+		},
+		{
+			"command":
+			{
+				"action": "moveFocus",
+				"direction": "down"
+			},
+			"keys": "alt+j"
+		},
+		{
+			"command":
+			{
+				"action": "moveFocus",
+				"direction": "up"
+			},
+			"keys": "alt+k"
+		},
+		{
+			"command":
+			{
+				"action": "moveFocus",
+				"direction": "right"
+			},
+			"keys": "alt+l"
+		},
+		{
+			// Close current pane
+			"command": {
+				"action": "closePane"
+			},
+			"keys": "alt+shift+w"
+		}
+
+	],
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"schemes":
+    [
+{
+	"name": "Weyland-Yutani",
+		"background": "#080D0B",
+		"foreground": "#B5E8B0",
+		"cursorColor": "#A6FF9B",
+		"selectionBackground": "#24452F",
+
+		"black": "#101713",
+		"red": "#FF4545",
+		"green": "#83D88A",
+		"yellow": "#D9B66D",
+		"blue": "#628D9E",
+		"purple": "#A58AAE",
+		"cyan": "#69B7A8",
+		"white": "#C1D0C2",
+
+		"brightBlack": "#526057",
+		"brightRed": "#FF7777",
+		"brightGreen": "#B1FF9E",
+		"brightYellow": "#FFE09A",
+		"brightBlue": "#8DBACB",
+		"brightPurple": "#C7A7D5",
+		"brightCyan": "#9CE0CF",
+		"brightWhite": "#F0FFF0"
+	}
+	,
+        {
+            "background": "#000000",
+            "black": "#0C0C0C",
+            "blue": "#0037DA",
+            "brightBlack": "#767676",
+            "brightBlue": "#3B78FF",
+            "brightCyan": "#61D6D6",
+            "brightGreen": "#16C60C",
+            "brightPurple": "#B4009E",
+            "brightRed": "#E74856",
+            "brightWhite": "#F2F2F2",
+            "brightYellow": "#F9F1A5",
+            "cursorColor": "#FFFFFF",
+            "cyan": "#3A96DD",
+            "foreground": "#FFFFFF",
+            "green": "#13A10E",
+            "name": "Color Scheme 18",
+            "purple": "#881798",
+            "red": "#C50F1F",
+            "selectionBackground": "#FFFFFF",
+            "white": "#CCCCCC",
+            "yellow": "#C19C00"
+        }
+    ],
